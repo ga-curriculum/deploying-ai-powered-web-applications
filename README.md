@@ -50,18 +50,11 @@ By the end of this module, participants will be able to:
 
 ### Key Differences
 
-* **Localhost:**
-* Url: `http://localhost:3000`
-* Environment: Your laptop's RAM and CPU.
-* Secrets: Stored in a local `.env` file.
-
-
-* **Production:**
-* Url: `https://my-ai-app.onrender.com`
-* Environment: A Linux container in a data center.
-* Secrets: **Cannot** use `.env` files (because they are `.gitignored`).
-
-
+| # | **Localhost** | **Production** |
+| --- | --- | --- |
+| **Url** | `http://localhost:3000` | `https://my-ai-app.onrender.com` |
+| **Environment** | Your laptop's RAM and CPU | A Linux container in a data center |
+| **Secrets** | Stored in a local `.env` file | **Cannot** use `.env` files (because they are `.gitignored`) |
 
 ---
 
